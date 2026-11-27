@@ -1,4 +1,4 @@
-const CACHE_NAME = 'maslahatchi-pro-cache-v8';
+const CACHE_NAME = 'maslahatchi-pro-cache-v9';
 const ASSETS = [
     './',
     './index.html',
